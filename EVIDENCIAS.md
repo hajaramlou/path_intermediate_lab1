@@ -71,7 +71,7 @@ Estos casos están en `test_limites_prioridad`, dentro de `tests/test_limites_ad
 
 ## Ayuda utilizada y comprensión
 
-Utilicé ChatGPT como apoyo para preparar el entorno, completar y corregir el código, y añadir pruebas. Después comprobé los cambios ejecutando las pruebas y el programa en mi equipo.
+Utilicé ChatGPT como apoyo para preparar el entorno, completar y corregir el código. Después comprobé los cambios ejecutando las pruebas y el programa en mi equipo.
 
 El recorrido de una incidencia es el siguiente: primero se lee una fila del CSV y se convierten sus campos. Al crear el objeto `Incident`, se validan los datos. Después, el clasificador propone una categoría y una confianza a partir de la descripción. Por otro lado, la política calcula la prioridad según el importe y la urgencia. El servicio reúne estos datos en una predicción con una explicación y, finalmente, se escribe el resultado en un JSON para su revisión humana.
 
@@ -106,10 +106,7 @@ He valorado cada subcriterio con todos sus puntos o con cero, según la evidenci
 
 **Puntuación bruta provisional:** 100/100.
 
-**Controles críticos:** queda pendiente revisar los archivos que se van a entregar para comprobar que no contienen datos reales ni secretos. El CLI procesó los tres registros y generó el JSON en la ejecución local de la carpeta original.
-
-**Nota de autoevaluación:** 100/100 provisional, sujeta a la comprobación de los controles críticos y a la revisión del profesor.
+**Nota de autoevaluación:** 100/100 provisional, sujeta a la revisión del profesor.
 
 **Una evidencia lograda:** la ejecución de `pytest` en la copia del fork mostró `20 passed`; además, el CLI procesó tres incidencias en la carpeta original.
 
-**Próxima acción:** ejecutar el CLI en la copia del fork, revisar los archivos de entrega y subir la solución mediante commit y push.
